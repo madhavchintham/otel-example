@@ -5,3 +5,14 @@ services:
       - '3000:3000'
       - '4317:4317'
       - '4318:4318'
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: otel_example:v10
+    depends_on:
+      - grafana-lgtm
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+    ports:
+      - '8080:8080'

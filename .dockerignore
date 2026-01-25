@@ -1,0 +1,6 @@
+target/
+.vscode/
+.gitigore
+.git/
+.mvn/
+.env
